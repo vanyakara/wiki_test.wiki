@@ -1,6 +1,9 @@
 # Header 1
 ## Table of contents
 
+1. [Tasks](#Tasks)<br>
+1.1 [Create a table](#Create-a-table)<br>
+1.2 [Create link and e-mail link](#Create-link-and-e//-mail-link)
 
 # Tasks
 ## Create a table
@@ -19,5 +22,5 @@ To complete this task follow the steps:
 ## Create link and e-mail link
 
 
-[Department CST](https://kst.tugab.bg)
+[Department CST](https://kst.tugab.bg)<br>
 [test e-mail](mailto:test@test.com)
