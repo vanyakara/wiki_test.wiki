@@ -28,4 +28,4 @@ To complete this task follow the steps:
 
 # Image
 
-|[image](https://github.com/vanyakara/wiki_test/blob/main/cat.jpg)
+![image](https://github.com/vanyakara/wiki_test/blob/main/cat.jpg)
