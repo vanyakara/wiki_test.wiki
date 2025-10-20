@@ -4,7 +4,7 @@
 1. [Tasks](#Tasks)<br>
 1.1 [Create a table](#Create-a-table)<br>
 1.2 [Create link and e-mail link](Create-link-and-e\\-mail-link)<br>
-2. Image
+2. [Image](#Image)
 
 # Tasks
 ## Create a table
