@@ -24,3 +24,7 @@ To complete this task follow the steps:
 
 [Department CST](https://kst.tugab.bg)<br>
 [test e-mail](mailto:test@test.com)
+
+# Image
+
+|[Image](https://github.com/vanyakara/wiki_test/blob/main/cat.jpg)
