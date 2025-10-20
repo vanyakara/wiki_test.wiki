@@ -1,0 +1,23 @@
+# Header 1
+## Table of contents
+
+
+# Tasks
+## Create a table
+The purpose of this task is to demonstrate how to create a table in GitHub Wiki.
+To complete this task follow the steps:
+1. Define the number of columns in the table
+2. Create header of every column started and ended with | with spaces
+3. Under the header row add --- for every column separated by | with spaces
+4. Add the rest of rows
+
+| **Col 1** | **Col 2** | **Col 3** | 
+--- | --- | ---
+| Text 11 | Text 12 | Text 13 |
+| Text 21 | | Text 23 |
+
+## Create link and e-mail link
+
+
+[Department CST](https://kst.tugab.bg)
+[test e-mail](mailto:test@test.com)
