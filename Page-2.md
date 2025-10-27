@@ -36,3 +36,11 @@ To complete this task follow the steps:
    <a href="https://www.youtube.com/watch?v=sJD-tAMk9N0">
    </a>
 </div>
+
+# Bold, Italic, Underline
+
+**This text is bold.**<br>
+*This text is italic.*<br>
+<ins>This text is underline.</ins><br>
+<ins>***This text is bold, italic and underline.***</ins><br>
+This text consist of **bold**, *italic* and <ins>underline</ins>.<br>
